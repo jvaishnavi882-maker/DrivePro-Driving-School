@@ -1,0 +1,454 @@
+
+/* =================================
+   1. GENERAL WEBSITE STYLING
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f8fc;
+    color: #222;
+    line-height: 1.6;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+/* =================================
+   2. NAVIGATION BAR
+================================= */
+
+header {
+    background-color: #102d50;
+    padding: 18px 8%;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+    font-size: 28px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.logo span {
+    color: #55aaff;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #55aaff;
+}
+
+
+/* =================================
+   3. HOMEPAGE HERO SECTION
+================================= */
+
+.hero {
+    min-height: 550px;
+    display: flex;
+    align-items: center;
+    padding: 60px 8%;
+
+    background:
+    linear-gradient(
+        rgba(10, 35, 65, 0.75),
+        rgba(10, 35, 65, 0.75)
+    ),
+    url("https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?w=1600");
+
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.welcome {
+    color: #55aaff;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.description {
+    font-size: 17px;
+    margin-bottom: 30px;
+}
+
+
+/* =================================
+   4. COMMON BUTTON DESIGN
+================================= */
+
+.btn {
+    display: inline-block;
+    background-color: #2478c5;
+    color: white;
+    padding: 13px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #15528d;
+    transform: translateY(-2px);
+}
+
+
+/* =================================
+   5. ABOUT SECTION
+================================= */
+
+.about {
+    padding: 65px 10%;
+    text-align: center;
+    background-color: white;
+}
+
+.about h2 {
+    color: #102d50;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.about p {
+    max-width: 800px;
+    margin: auto;
+    color: #555;
+}
+
+
+/* =================================
+   6. WHY CHOOSE US SECTION
+================================= */
+
+.features {
+    padding: 65px 8%;
+    text-align: center;
+}
+
+.features h2 {
+    color: #102d50;
+    font-size: 32px;
+    margin-bottom: 35px;
+}
+
+.feature-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.feature-card {
+    background-color: white;
+    padding: 30px 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+}
+
+.feature-card h3 {
+    color: #2478c5;
+    margin-bottom: 12px;
+}
+
+
+/* =================================
+   7. COURSE PAGE HEADING
+================================= */
+
+.courses-header,
+.contact-header {
+    background-color: #e5effa;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.courses-header h1,
+.contact-header h1 {
+    color: #102d50;
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.courses-header p,
+.contact-header p {
+    color: #555;
+}
+
+
+/* =================================
+   8. COURSE CARDS
+================================= */
+
+.courses {
+    padding: 60px 8%;
+}
+
+.course-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.course-card {
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    padding-bottom: 25px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.course-card:hover {
+    transform: translateY(-5px);
+}
+
+.course-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.course-card h2 {
+    color: #102d50;
+    font-size: 21px;
+    padding: 18px 20px 10px;
+}
+
+.course-card p {
+    color: #666;
+    padding: 0 20px;
+}
+
+.course-card ul {
+    padding: 15px 40px;
+    color: #555;
+}
+
+.course-card h3 {
+    color: #2478c5;
+    font-size: 24px;
+    padding: 0 20px 15px;
+}
+
+.course-card .btn {
+    margin-left: 20px;
+}
+
+
+/* =================================
+   9. COURSE SCHEDULE
+================================= */
+
+.schedule {
+    padding: 60px 8%;
+    text-align: center;
+    background-color: white;
+}
+
+.schedule h2 {
+    color: #102d50;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.schedule p {
+    color: #555;
+    margin-bottom: 25px;
+}
+
+.schedule table {
+    width: 100%;
+    max-width: 850px;
+    margin: auto;
+    border-collapse: collapse;
+}
+
+.schedule th,
+.schedule td {
+    border: 1px solid #ddd;
+    padding: 15px;
+}
+
+.schedule th {
+    background-color: #102d50;
+    color: white;
+}
+
+.schedule tr:nth-child(even) {
+    background-color: #edf3fa;
+}
+
+
+/* =================================
+   10. CONTACT FORM
+================================= */
+
+.contact-section {
+    padding: 60px 20px;
+}
+
+.contact-container {
+    max-width: 650px;
+    margin: auto;
+    background-color: white;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+
+.contact-container h2 {
+    text-align: center;
+    color: #102d50;
+    margin-bottom: 25px;
+    font-size: 28px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+    color: #333;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #2478c5;
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+#formMessage {
+    margin-top: 15px;
+    font-weight: bold;
+    color: #16834a;
+}
+
+
+/* =================================
+   11. FOOTER
+================================= */
+
+footer {
+    background-color: #102d50;
+    color: white;
+    text-align: center;
+    padding: 22px;
+}
+
+
+/* =================================
+   12. RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 768px) {
+
+    header {
+        padding: 15px 5%;
+    }
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        gap: 18px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero {
+        min-height: 450px;
+        padding: 45px 6%;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .feature-container,
+    .course-container {
+        grid-template-columns: 1fr;
+    }
+
+    .courses-header h1,
+    .contact-header h1 {
+        font-size: 28px;
+    }
+
+    .contact-container {
+        padding: 25px 18px;
+    }
+
+    .schedule {
+        padding: 40px 4%;
+        overflow-x: auto;
+    }
+
+    .schedule table {
+        min-width: 500px;
+    }
+}

@@ -1,0 +1,166 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>DrivePro - Contact Us</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar">
+
+            <a href="index.html" class="logo">
+                Drive<span>Pro.</span>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="courses.html">Courses</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+
+    <!-- Contact Heading -->
+    <section class="contact-header">
+
+        <h1>Get In Touch With Us</h1>
+
+        <p>
+            Ready to start your driving journey?
+            Send us an enquiry and our team will guide you.
+        </p>
+
+    </section>
+
+
+    <!-- Contact Form -->
+    <section class="contact-section">
+
+        <div class="contact-container">
+
+            <h2>Send Us An Enquiry</h2>
+
+            <form id="contactForm">
+
+                <div class="form-group">
+
+                    <label for="name">Full Name</label>
+
+                    <input
+                        type="text"
+                        id="name"
+                        name="name"
+                        placeholder="Enter your full name"
+                        required>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="email">Email Address</label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="Enter your email"
+                        required>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="phone">Phone Number</label>
+
+                    <input
+                        type="tel"
+                        id="phone"
+                        name="phone"
+                        placeholder="Enter your phone number"
+                        pattern="[0-9]{10}"
+                        title="Please enter a 10-digit phone number"
+                        required>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="course">Select Driving Course</label>
+
+                    <select id="course" name="course" required>
+
+                        <option value="">Choose a course</option>
+
+                        <option value="Beginner Driving Course">
+                            Beginner Driving Course
+                        </option>
+
+                        <option value="Advanced Driving Course">
+                            Advanced Driving Course
+                        </option>
+
+                        <option value="Automatic Driving Course">
+                            Automatic Driving Course
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="message">Your Message</label>
+
+                    <textarea
+                        id="message"
+                        name="message"
+                        placeholder="Write your message here"
+                        rows="5"
+                        required></textarea>
+
+                </div>
+
+
+                <button type="submit" class="btn">
+                    Submit Enquiry
+                </button>
+
+                <p id="formMessage"></p>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <p>
+            © 2026 DrivePro Driving School.
+            All rights reserved.
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
